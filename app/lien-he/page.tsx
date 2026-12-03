@@ -4,7 +4,7 @@ import { faq } from "@/data/faq";
 import { pageMeta } from "@/data/seo";
 export const metadata = pageMeta(
   "Liên hệ & FAQ",
-  "Liên hệ với PRESMILE và tìm câu trả lời cho các câu hỏi về bộ nhả kem.",
+  "Liên hệ với iHave và tìm câu trả lời cho các câu hỏi về bộ nhả kem.",
   "/lien-he",
 );
 export default function Page() {
@@ -13,7 +13,7 @@ export default function Page() {
       <Crumbs current="Liên hệ" />
       <header className="page-intro">
         <p className="eyebrow">Hỗ trợ</p>
-        <h1>Liên hệ PRESMILE</h1>
+        <h1>Liên hệ iHave</h1>
       </header>
       <div className="contact-grid">
         <ContactForm />

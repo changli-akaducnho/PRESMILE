@@ -11,12 +11,13 @@ import {
 import { Newsletter } from "@/components/Footer";
 import { faq } from "@/data/faq";
 import { posts } from "@/data/posts";
+import { product } from "@/data/products";
 import { pageMeta } from "@/data/seo";
 export const metadata = pageMeta(
   "Gọn góc nhỏ. Trọn nụ cười.",
-  "Khám phá bộ nhả kem đánh răng và giá treo bàn chải PRESMILE, thiết kế gắn tường cho góc lavabo ngăn nắp.",
+  `Khám phá ${product.name}, bộ nhả kem đánh răng và giá treo bàn chải gắn tường tại iHave.`,
   "/",
-  "lifestyle",
+  "ihave-compact",
 );
 export default function Home() {
   return (
@@ -36,22 +37,31 @@ export default function Home() {
             />
           </div>
           <div className="story-copy">
-            <p className="eyebrow">Câu chuyện PRESMILE</p>
+            <p className="eyebrow">
+              Câu chuyện <span className="brand-case">iHave</span>
+            </p>
             <h2>
               Simple. <br />
               Organized. <br />
               Everyday.
             </h2>
             <p>Một thói quen chăm sóc răng miệng đơn giản và ngăn nắp hơn.</p>
-            <Link className="text-link" href="/ve-presmile">
-              Đọc câu chuyện PRESMILE
+            <Link className="text-link" href="/ve-ihave">
+              Đọc câu chuyện iHave
             </Link>
           </div>
         </div>
       </section>
       <section className="section wrap compact-top">
         <div className="section-row">
-          <SectionHeading label="Blog PRESMILE" title="Góc đọc mỗi ngày" />
+          <SectionHeading
+            label={
+              <>
+                Blog <span className="brand-case">iHave</span>
+              </>
+            }
+            title="Góc đọc mỗi ngày"
+          />
           <Link className="text-link" href="/blog">
             Tất cả bài viết
           </Link>

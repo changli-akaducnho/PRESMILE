@@ -1,10 +1,11 @@
 export const product = {
-  slug: "presmile-toothpaste-dispenser",
-  name: "Bộ nhả kem đánh răng & giá treo bàn chải",
-  shortName: "Bộ nhả kem PRESMILE",
+  slug: "ihave-compact",
+  name: "iHave Compact",
+  category: "Bộ nhả kem đánh răng & giá treo bàn chải",
   description:
     "Bộ nhả kem nhấn thủ công kết hợp giá treo 4 bàn chải, giúp thu gọn góc lavabo mỗi ngày.",
-  price: null as number | null, // TODO: cập nhật giá bán chính thức (VND).
+  regularPrice: 199_000,
+  salePrice: 179_000 as number | null,
   colors: [
     { name: "Hồng phấn", hex: "#edb9c4", available: true },
     { name: "Trắng", hex: "#ffffff", available: false },
@@ -12,8 +13,8 @@ export const product = {
   ], // TODO: xác nhận ảnh và tình trạng mở bán từng màu.
   gallery: [
     {
-      file: "product",
-      alt: "Bộ nhả kem và giá bàn chải PRESMILE màu hồng phấn",
+      file: "ihave-compact",
+      alt: "Bộ nhả kem và giá bàn chải iHave Compact màu hồng phấn",
     },
     { file: "structure", alt: "Các bộ phận của bộ nhả kem khi tách rời" },
     { file: "detail-1", alt: "Cận cảnh khe giữ tuýp kem" },
@@ -30,13 +31,10 @@ export const product = {
   // TODO: bổ sung kích thước, khối lượng và tải trọng sau khi có thông số đã xác minh.
 };
 export const productUrl = "/san-pham/" + product.slug;
-export function priceLabel(quantity = 1) {
-  return product.price == null
-    ? "Liên hệ"
-    : new Intl.NumberFormat("vi-VN", {
-        style: "currency",
-        currency: "VND",
-      }).format(product.price * quantity);
+export const sellingPrice = product.salePrice ?? product.regularPrice;
+const currency = new Intl.NumberFormat("vi-VN");
+export function formatPrice(amount: number) {
+  return currency.format(amount) + "₫";
 }
 export const features = [
   {

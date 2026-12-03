@@ -11,7 +11,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 export const metadata: Metadata = {
   metadataBase: new URL(origin),
-  title: { default: "PRESMILE", template: "%s | PRESMILE" },
+  title: { default: "iHave", template: "%s | iHave" },
   description: "Phụ kiện phòng tắm cho góc lavabo ngăn nắp mỗi ngày.",
 };
 export default function RootLayout({

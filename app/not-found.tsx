@@ -5,7 +5,7 @@ export default function NotFound() {
       <p className="eyebrow">404</p>
       <h1>Chưa tìm thấy trang</h1>
       <p>
-        Đường dẫn này có thể đã thay đổi. Mời bạn trở lại trang chủ PRESMILE.
+        Đường dẫn này có thể đã thay đổi. Mời bạn trở lại trang chủ iHave.
       </p>
       <Link className="btn dark" href="/">
         Về trang chủ

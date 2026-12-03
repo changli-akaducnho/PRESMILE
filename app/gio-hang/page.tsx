@@ -3,7 +3,7 @@ import { Crumbs } from "@/components/Common";
 import { pageMeta } from "@/data/seo";
 export const metadata = pageMeta(
   "Giỏ hàng",
-  "Kiểm tra sản phẩm và số lượng trong giỏ PRESMILE.",
+  "Kiểm tra sản phẩm và số lượng trong giỏ iHave.",
   "/gio-hang",
 );
 export default function Page() {

@@ -4,7 +4,7 @@ export const faq = [
     "Khe lắp được thiết kế để tương thích với hầu hết các loại tuýp kem. Hãy đối chiếu đầu tuýp với hướng dẫn đi kèm sản phẩm.",
   ],
   [
-    "Lắp PRESMILE có cần khoan tường không?",
+    "Lắp iHave Compact có cần khoan tường không?",
     "Thiết bị dùng giá gắn tường không khoan. Làm sạch bề mặt phù hợp và làm theo hướng dẫn đi kèm sản phẩm.",
   ],
   [

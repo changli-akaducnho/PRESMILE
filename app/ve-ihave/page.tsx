@@ -2,10 +2,10 @@ import { Crumbs, Photo, SectionHeading } from "@/components/Common";
 import { ProblemSolution } from "@/components/Overview";
 import { pageMeta } from "@/data/seo";
 export const metadata = pageMeta(
-  "Về PRESMILE",
+  "Về iHave",
   "Câu chuyện về thương hiệu Việt Nam đề xuất dành cho phụ kiện phòng tắm và chăm sóc răng miệng hằng ngày.",
-  "/ve-presmile",
-  "lifestyle",
+  "/ve-ihave",
+  "ihave-compact",
 );
 const values = [
   ["Tiện lợi", "Convenience", "Đồ dùng hằng ngày ở ngay nơi cần đến."],
@@ -21,21 +21,21 @@ export default function Page() {
   return (
     <>
       <div className="wrap">
-        <Crumbs current="Về PRESMILE" />
+        <Crumbs current="Về iHave" />
         <div className="inner-hero">
           <div>
             <p className="eyebrow">Simplifying Everyday Oral Care</p>
             <h1>Simple. Organized. Everyday.</h1>
             <p>
-              PRESMILE là thương hiệu Việt Nam ở giai đoạn đề xuất, với mục đích
+              iHave là thương hiệu Việt Nam ở giai đoạn đề xuất, với mục đích
               giúp việc sắp xếp và chăm sóc răng miệng hằng ngày thuận tiện, dễ
               tiếp cận hơn.
             </p>
           </div>
           <div className="inner-photo">
             <Photo
-              file="lifestyle"
-              alt="Thiết kế PRESMILE trong phòng tắm"
+              file="ihave-compact"
+              alt="Thiết kế iHave trong phòng tắm"
               priority
             />
           </div>
@@ -46,7 +46,7 @@ export default function Page() {
         <div className="wrap">
           <SectionHeading
             label="Giá trị thương hiệu"
-            title="Điều PRESMILE theo đuổi"
+            title="Điều iHave theo đuổi"
           />
           <div className="value-grid">
             {values.map(([v, en, d]) => (

@@ -24,7 +24,7 @@ export default function Page() {
           </div>
           <div className="inner-photo">
             <Photo
-              file="lifestyle"
+              file="ihave-compact"
               alt="Bộ nhả kem được gắn cạnh lavabo"
               priority
             />

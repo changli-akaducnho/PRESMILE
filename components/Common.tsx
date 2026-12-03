@@ -29,10 +29,10 @@ export function Photo({
 }
 export function Logo() {
   return (
-    <Link href="/" className="wordmark" aria-label="PRESMILE – Trang chủ">
-      PRESM
+    <Link href="/" className="wordmark" aria-label="iHave – Trang chủ">
+      iH
       <span className="smile-letters">
-        ILE
+        ave
         <svg viewBox="0 0 48 10" aria-hidden="true">
           <path
             d="M4 2 Q24 14 43 2"
@@ -51,7 +51,7 @@ export function SectionHeading({
   title,
   children,
 }: {
-  label?: string;
+  label?: React.ReactNode;
   title: string;
   children?: React.ReactNode;
 }) {

@@ -6,14 +6,14 @@ import {
 } from "@/components/Common";
 import { HotspotImage, ProductDetails } from "@/components/Product";
 import { NewsletterForm } from "@/components/Forms";
-import { product, productUrl } from "@/data/products";
+import { product, productUrl, sellingPrice } from "@/data/products";
 import { posts } from "@/data/posts";
 import { origin, jsonLd, pageMeta } from "@/data/seo";
 export const metadata = pageMeta(
   product.name,
   product.description,
   productUrl,
-  "product",
+  "ihave-compact",
 );
 export default function Page() {
   const schema = {
@@ -22,9 +22,15 @@ export default function Page() {
     name: product.name,
     description: product.description,
     image: product.gallery.map((p) => origin + "/images/" + p.file + ".webp"),
-    brand: { "@type": "Brand", name: "PRESMILE" },
+    brand: { "@type": "Brand", name: "iHave" },
     material: "Nhựa ABS",
     color: "Hồng phấn",
+    offers: {
+      "@type": "Offer",
+      priceCurrency: "VND",
+      price: sellingPrice,
+      url: origin + productUrl,
+    },
     url: origin + productUrl,
   };
   return (

@@ -2,7 +2,8 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Check, Plus, ShoppingBag } from "lucide-react";
-import { product, productUrl, features, priceLabel } from "@/data/products";
+import { product, productUrl, features } from "@/data/products";
+import { ProductPrice } from "./ProductPrice";
 import { Photo, SectionHeading } from "./Common";
 import { Quantity, useCart } from "./Cart";
 export function HotspotImage() {
@@ -18,7 +19,7 @@ export function HotspotImage() {
           <div className="structure-photo">
             <Photo
               file="structure"
-              alt="Hình tách lớp các bộ phận của bộ nhả kem PRESMILE"
+              alt="Hình tách lớp các bộ phận của bộ nhả kem iHave"
             />
             {features.map((f, i) => (
               <button
@@ -78,11 +79,18 @@ export function ProductCard() {
   const { add } = useCart();
   return (
     <section className="section wrap">
-      <SectionHeading label="Sản phẩm PRESMILE" title="Bộ đôi cho góc lavabo" />
+      <SectionHeading
+        label={
+          <>
+            Sản phẩm <span className="brand-case">iHave</span>
+          </>
+        }
+        title="Bộ đôi cho góc lavabo"
+      />
       <div className="featured-card">
         <Link href={productUrl} className="featured-img">
-          <Photo file="hero" alt="Bộ nhả kem màu hồng phấn" />
-          <Photo file="lifestyle" alt="" className="hover-photo" />
+          <Photo file="ihave-compact" alt="Bộ nhả kem màu hồng phấn" />
+          <Photo file="story" alt="" className="hover-photo" />
         </Link>
         <div className="featured-copy">
           <span className="product-tag">
@@ -91,7 +99,7 @@ export function ProductCard() {
           </span>
           <h3>{product.name}</h3>
           <p>{product.description}</p>
-          <strong className="price">{priceLabel()}</strong>
+          <ProductPrice />
           <Swatches />
           <div className="button-row">
             <button className="btn dark" onClick={() => add(1)}>
@@ -140,7 +148,7 @@ export function ProductDetails() {
         <p className="eyebrow">Phụ kiện phòng tắm</p>
         <h1>{product.name}</h1>
         <p>{product.description}</p>
-        <strong className="price">{priceLabel()}</strong>
+        <ProductPrice />
         <div className="rule" />
         <h2>Màu sản phẩm</h2>
         <Swatches />

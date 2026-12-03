@@ -246,6 +246,11 @@ main:focus {
   letter-spacing: -0.075em;
   padding-bottom: 5px;
 }
+.brand-case {
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 600;
+}
 .smile-letters {
   position: relative;
 }
@@ -389,6 +394,20 @@ main:focus {
 .hero-photo > img {
   object-fit: cover;
   object-position: center 52%;
+}
+.hero-photo.slide-0 {
+  container-type: size;
+  overflow: hidden;
+  background: linear-gradient(165deg, #fff9fa, #f2e9f1);
+}
+.hero-photo.slide-0 > img {
+  object-fit: contain;
+  object-position: left center;
+  mask-image: linear-gradient(to right, black 82cqh, transparent 97cqh);
+}
+.hero-photo.slide-0 .hero-pin {
+  left: min(78cqh, 78%);
+  top: 43%;
 }
 .hero-photo.slide-2 {
   background: #f8eef0;
@@ -700,9 +719,21 @@ main:focus {
 .price {
   font-weight: 600;
   font-size: 1.3rem;
-  display: block;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.65rem;
   color: var(--green);
   margin: 1.2rem 0;
+}
+.price s {
+  font-size: 0.83em;
+  font-weight: 400;
+  color: var(--dim);
+}
+.cart-line .price {
+  font-size: 1rem;
+  margin: 0.25rem 0 0.7rem;
 }
 .swatches {
   display: flex;

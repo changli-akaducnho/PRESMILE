@@ -40,7 +40,7 @@ function MobileDrawer({ close }: { close: () => void }) {
             <ArrowLeft size={17} /> Quay lại
           </button>
           <Link href={productUrl} onClick={close}>
-            {product.shortName}
+            {product.name}
           </Link>
           <Link href="/cach-hoat-dong" onClick={close}>
             Hướng dẫn sử dụng
@@ -76,7 +76,7 @@ function normalize(s: string) {
 function SearchBox({ close }: { close: () => void }) {
   const [q, setQ] = useState("");
   const items = [
-    { href: productUrl, label: product.name },
+    { href: productUrl, label: product.name + " · " + product.category },
     ...nav.slice(1),
     ...posts.map((p) => ({ href: "/blog/" + p.slug, label: p.title })),
   ];

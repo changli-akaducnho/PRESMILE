@@ -8,8 +8,10 @@ import {
 } from "react";
 import Link from "next/link";
 import { Minus, Plus, ShoppingBag, Trash2 } from "lucide-react";
-import { priceLabel, product, productUrl } from "@/data/products";
+import { formatPrice, sellingPrice, product, productUrl } from "@/data/products";
+import { ProductPrice } from "./ProductPrice";
 import { Photo } from "./Common";
+// Retain existing carts across the brand rename.
 const key = "presmile.cart.v1";
 let fallback = 0;
 let memoryOnly = false;
@@ -115,7 +117,7 @@ export function CartContents({ drawer = false }: { drawer?: boolean }) {
       <div className="empty-cart">
         <ShoppingBag size={42} strokeWidth={1.2} />
         <h2>Giỏ hàng đang trống</h2>
-        <p>Khám phá bộ nhả kem và giá treo bàn chải PRESMILE.</p>
+        <p>Khám phá bộ nhả kem và giá treo bàn chải iHave.</p>
         <Link
           className="btn dark"
           href={productUrl}
@@ -134,11 +136,12 @@ export function CartContents({ drawer = false }: { drawer?: boolean }) {
       )}
       <div className="cart-line">
         <div className="cart-img">
-          <Photo file="product" alt={product.shortName} sizes="100px" />
+          <Photo file="ihave-compact" alt={product.name} sizes="100px" />
         </div>
         <div>
-          <h3>{product.shortName}</h3>
-          <p>Hồng phấn · {priceLabel()}</p>
+          <h3>{product.name}</h3>
+          <p>Hồng phấn</p>
+          <ProductPrice />
           <Quantity qty={qty} change={setQty} />
         </div>
         <button
@@ -151,7 +154,7 @@ export function CartContents({ drawer = false }: { drawer?: boolean }) {
       </div>
       <div className="total">
         <span>Tổng tiền</span>
-        <strong>{priceLabel(qty)}</strong>
+        <strong>{formatPrice(sellingPrice * qty)}</strong>
       </div>
       {drawer ? (
         <Link
@@ -167,7 +170,7 @@ export function CartContents({ drawer = false }: { drawer?: boolean }) {
             Thanh toán · Sắp có
           </button>
           <Link className="text-link" href="/lien-he">
-            Liên hệ về giá sản phẩm
+            Liên hệ về sản phẩm
           </Link>
         </>
       )}

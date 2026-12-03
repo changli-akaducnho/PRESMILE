@@ -1,4 +1,4 @@
-# PRESMILE
+# iHave
 
 Website thương hiệu và giới thiệu sản phẩm bằng tiếng Việt, dùng Next.js App Router, TypeScript và Tailwind CSS. Các trang nội dung và tám bài blog mẫu được dựng sẵn khi build. Giỏ hàng hoạt động phía trình duyệt.
 
@@ -37,13 +37,13 @@ Dừng server đang dùng cổng 3000 trước khi chuyển giữa bản dev và
 
 ## Ảnh và thiết kế
 
-Ảnh phòng tắm ở đầu trang được cắt, dàn lại từ tệp bắt đầu bằng `1795788732149`. Ảnh sản phẩm hồng trên bục dùng tệp `1795788737464`. Ảnh tách lớp và bốn ảnh cận cảnh dùng tệp `1795789816396`. Ảnh câu chuyện thương hiệu dùng tệp `1795788730416`. Các tên trên là phần đầu của tên tệp trong thư mục ảnh gốc.
+Ảnh chính của iHave Compact dùng ảnh nền hồng do chủ thương hiệu cung cấp, lưu dưới dạng `public/images/ihave-compact.webp`. Ảnh tách lớp và bốn ảnh cận cảnh dùng tệp bắt đầu bằng `1795789816396`. Ảnh câu chuyện thương hiệu dùng tệp `1795788730416` trong thư mục ảnh gốc.
 
 Trang chủ đặt lời giới thiệu cạnh ảnh sản phẩm đang gắn tường. Các trang dùng font Be Vietnam Pro phục vụ từ máy chủ của website, nền trắng, mint và hồng phấn. Nút chính dùng xanh đậm để chữ dễ đọc. Menu và giỏ hàng dùng hộp thoại hỗ trợ bàn phím, đóng bằng Escape. Phần cấu tạo hỗ trợ chọn cùng một chi tiết bằng số trên hình hoặc bằng danh sách tên.
 
 ## Cần cập nhật trước khi mở bán
 
-- **Giá và biến thể.** Điền giá bằng VND vào `product.price`. Giá trị `null` hiển thị “Liên hệ”. Xác nhận tình trạng bán và ảnh chính thức cho màu Trắng và Mint. Bản mẫu chỉ thêm được phiên bản Hồng phấn vào giỏ.
+- **Giá và biến thể.** Trong `data/products.ts`, iHave Compact có giá gốc `regularPrice` là 199.000₫ và giá khuyến mãi `salePrice` là 179.000₫. Khi kết thúc ưu đãi, đặt `salePrice` thành `null` để giỏ hàng tính theo giá gốc. Xác nhận tình trạng bán và ảnh chính thức cho màu Trắng và Mint. Bản mẫu chỉ thêm được phiên bản Hồng phấn vào giỏ.
 - **Thông số và hướng dẫn.** Bổ sung kích thước, khối lượng, tải trọng, danh sách bề mặt và đầu tuýp phù hợp, quy trình lắp và bảo trì đã kiểm chứng. Các bước hiện tại có ghi chú làm theo hướng dẫn đi kèm.
 - **Chính sách và kênh hỗ trợ.** Cung cấp điều khoản giao hàng, đổi trả, bảo hành, quyền riêng tư, địa chỉ liên hệ và URL mạng xã hội.
 - **Blog.** Thay nội dung mẫu trong `data/posts.json`, duyệt ảnh và điền ngày theo dạng `YYYY-MM-DD`. Giá trị `null` hiển thị “Chưa xuất bản”.

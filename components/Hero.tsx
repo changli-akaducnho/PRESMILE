@@ -3,22 +3,22 @@ import { useState } from "react";
 import Link from "next/link";
 import { ChevronLeft, ChevronRight, Play, Plus, Sprout } from "lucide-react";
 import { Photo } from "./Common";
-import { productUrl } from "@/data/products";
+import { product, productUrl } from "@/data/products";
 const slides = [
   {
-    img: "lifestyle",
-    label: "Góc lavabo",
-    alt: "Bộ nhả kem hồng phấn trên tường xanh bạc hà cạnh gương và chậu cây",
+    img: "ihave-compact",
+    label: "Hồng phấn",
+    alt: "iHave Compact màu hồng phấn gắn trên tường cạnh chậu cây và bình xà phòng",
   },
   {
-    img: "hero",
-    label: "Phiên bản hồng phấn",
-    alt: "Thiết kế hồng phấn nhìn từ phía trước",
+    img: "story",
+    label: "Góc phòng tắm",
+    alt: "iHave Compact màu hồng phấn trên nền gạch tối",
   },
   {
     img: "structure",
     label: "Cấu tạo",
-    alt: "Các chi tiết tách rời của bộ nhả kem PRESMILE",
+    alt: "Các chi tiết tách rời của bộ nhả kem iHave",
   },
 ];
 export function Hero() {
@@ -37,8 +37,8 @@ export function Hero() {
             <em>Trọn nụ cười.</em>
           </h1>
           <p className="hero-sub">
-            Bộ nhả kem đánh răng & giá treo bàn chải gắn tường. Một thiết kế gọn
-            nhẹ cho góc lavabo ngăn nắp mỗi ngày.
+            {product.name} kết hợp bộ nhả kem đánh răng và giá treo 4 bàn chải
+            trên tường, giúp góc lavabo ngăn nắp mỗi ngày.
           </p>
           <div className="hero-actions">
             <Link className="btn dark" href={productUrl}>
@@ -78,9 +78,9 @@ export function Hero() {
             {slide.label}
             <strong>
               {index === 0
-                ? "PRESMILE · Hồng phấn"
+                ? product.name
                 : index === 1
-                  ? "Mặt trước"
+                  ? product.name
                   : "Năm chi tiết chính"}
             </strong>
           </span>

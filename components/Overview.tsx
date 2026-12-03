@@ -45,15 +45,15 @@ export function ProblemSolution() {
           title="Một thiết kế, hai công dụng."
         />
         <p>
-          Tuýp kem và bàn chải thường nằm ở hai nơi. PRESMILE đưa cả hai lên
-          tường, để mặt lavabo có thêm khoảng trống.
+          Tuýp kem và bàn chải thường nằm ở hai nơi. iHave đưa cả hai lên tường,
+          để mặt lavabo có thêm khoảng trống.
         </p>
       </div>
       <div className="problem-grid">
         <div className="editorial-photo">
           <Photo
-            file="hero"
-            alt="Tuýp kem và bàn chải được sắp cùng nhau trong bộ PRESMILE"
+            file="ihave-compact"
+            alt="Tuýp kem và bàn chải được sắp cùng nhau trong bộ iHave Compact"
           />
         </div>
         <div className="compare-copy">
@@ -66,7 +66,9 @@ export function ProblemSolution() {
             </p>
           </div>
           <div>
-            <span className="eyebrow">Với PRESMILE</span>
+            <span className="eyebrow">
+              Với <span className="brand-case">iHave Compact</span>
+            </span>
             <h3>Cùng một chỗ, vừa tầm tay</h3>
             <p>
               Khe giữ tuýp kem nằm ngay cạnh khay bàn chải. Lấy kem, dùng xong

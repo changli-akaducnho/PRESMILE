@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     productUrl,
     "/cach-hoat-dong",
     "/blog",
-    "/ve-presmile",
+    "/ve-ihave",
     "/lien-he",
     "/chinh-sach",
     ...posts.map((p) => "/blog/" + p.slug),

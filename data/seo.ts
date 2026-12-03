@@ -7,7 +7,7 @@ export function pageMeta(
   title: string,
   description: string,
   path: string,
-  image = "hero",
+  image = "ihave-compact",
 ): Metadata {
   return {
     title,
@@ -17,7 +17,7 @@ export function pageMeta(
       title,
       description,
       url: path,
-      siteName: "PRESMILE",
+      siteName: "iHave",
       locale: "vi_VN",
       images: [{ url: "/images/" + image + ".webp", alt: title }],
     },

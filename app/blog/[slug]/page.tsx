@@ -30,7 +30,7 @@ export default async function Page({ params }: Props) {
     articleSection: p.category,
     image: origin + "/images/" + p.image + ".webp",
     mainEntityOfPage: origin + "/blog/" + p.slug,
-    author: { "@type": "Organization", name: "PRESMILE" },
+    author: { "@type": "Organization", name: "iHave" },
     ...(p.date ? { datePublished: p.date } : {}),
   };
   return (
